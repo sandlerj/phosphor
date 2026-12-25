@@ -1,4 +1,4 @@
 build/
-firmware/secrets.h
 .DS_Store
 *.bin
+libraries/Adafruit_*
